@@ -6,7 +6,7 @@
       "name": "@agiterra/slack-claude-code",
       "dependencies": {
         "@agiterra/mcp-tee": "agiterra/mcp-tee#v0.1.0",
-        "@agiterra/slack-tools": "agiterra/slack-tools#v0.7.1",
+        "@agiterra/slack-tools": "agiterra/slack-tools#v0.7.2",
         "@agiterra/wire-tools": "agiterra/wire-tools#v2.25.2",
         "@modelcontextprotocol/sdk": "^1.0.0",
       },
@@ -18,7 +18,7 @@
   "packages": {
     "@agiterra/mcp-tee": ["@agiterra/mcp-tee@github:agiterra/mcp-tee#ecdf634", { "bin": { "mcp-tee": "./bin/mcp-tee.sh" } }, "agiterra-mcp-tee-ecdf634", "sha512-JWjvscg2DDNrBidXKPTveVQQmTI2iWC3KnsexKy45ZiahQNyo0tbQXkCn/r1FQrt4OPO9na8capDbc7GdF/bRw=="],
 
-    "@agiterra/slack-tools": ["@agiterra/slack-tools@github:agiterra/slack-tools#c08d75c", { "dependencies": { "@agiterra/wire-tools": "agiterra/wire-tools#v2.25.2", "@modelcontextprotocol/sdk": "^1.29.0" } }, "agiterra-slack-tools-c08d75c", "sha512-xVXeTc93zRkZSNBhq4GNpUMp6uMBd8p8Sk0ewVwDvxXSyL2XKHwcF9tUPEeZkencmVeDueJSYMuqKdEP9Oeu6Q=="],
+    "@agiterra/slack-tools": ["@agiterra/slack-tools@github:agiterra/slack-tools#0592457", { "dependencies": { "@agiterra/wire-tools": "agiterra/wire-tools#v2.25.2", "@modelcontextprotocol/sdk": "^1.29.0" } }, "agiterra-slack-tools-0592457", "sha512-5XYJigjCVC960C5EkZ5FRW6nlfY6IkNTeB1+19iw+WTA3ciyZlZBes+KfvB0gR/p+s7ekcGpqibOl7Yylu2N/g=="],
 
     "@agiterra/wire-tools": ["@agiterra/wire-tools@github:agiterra/wire-tools#1843dc7", { "dependencies": { "@modelcontextprotocol/sdk": "^1.29.0", "pino": "^10.3.1" } }, "agiterra-wire-tools-1843dc7", "sha512-hQbp6DPNhiErqfD7TH4J0DnY7GWId/SYmnCMml3J4U6Ls/W93MztWIcDatJAkp9F9ygSLMlTiRNNAFbMI9rTyw=="],
 
